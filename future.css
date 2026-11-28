@@ -65,6 +65,9 @@ figcaption{border:1px solid #a9d7ed35;border-left:2px solid #79deff;border-radiu
 .door-number{color:#bda9dd;font-family:monospace}
 .cred:before{border-radius:0;background:#c1a7ff;box-shadow:0 0 13px #b493ff70}
 .records .cred{border-left-color:#a88ae855}
+.records .cred .speaking-photos img{border-color:#b69cff2b;box-shadow:0 18px 40px #0005}
+.records .cred .speaking-link{color:#cbb6ff}
+.records .cred .speaking-body{color:#b7aec8}
 .year{color:#d2c5ed;text-shadow:0 0 65px #8f60d938}
 #contact{background:radial-gradient(ellipse at 0 0,#56358e55,transparent 65%),var(--panel)}
 .links a{border-radius:3px;background:linear-gradient(120deg,#43637d15,transparent)}

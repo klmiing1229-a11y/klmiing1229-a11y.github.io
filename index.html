@@ -219,7 +219,12 @@ section{padding:0 var(--gutter)}
 .cred .org{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
 .cred h3{font-family:var(--serif);font-weight:400;font-size:clamp(24px,2.4vw,34px);line-height:1.1;margin:14px 0 10px}
 .cred p{margin:0;color:var(--ink-3);font-family:var(--mono);font-size:12px;letter-spacing:.06em}
-@media (max-width:900px){.creds{grid-template-columns:1fr}.creds > span{display:none}}
+.cred.speaking{grid-column:1 / -1;border-top:1px solid var(--ink);padding-top:28px;margin-bottom:18px}
+.cred.speaking .speaking-body{margin:14px 0 0;max-width:62ch;color:var(--ink-2);font:16px/1.65 var(--sans, 'Inter Tight', Arial, sans-serif);letter-spacing:0}
+.cred.speaking .speaking-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0 16px}
+.cred.speaking .speaking-photos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;border:1px solid var(--rule);background:var(--bg-2)}
+.cred.speaking .speaking-link{display:inline-block;margin-top:4px;font:12px var(--mono);letter-spacing:.08em;color:var(--accent)}
+@media (max-width:900px){.creds{grid-template-columns:1fr}.creds > span{display:none}.cred.speaking .speaking-photos{grid-template-columns:1fr}}
 
 /* contact */
 .contact{padding-bottom:10vh}
@@ -465,7 +470,17 @@ footer button:focus-visible{outline:1px solid var(--accent);outline-offset:4px}
   <section class="chapter" id="credentials" data-chapter="record">
     <div class="head reveal"><span class="num">04 / Record</span><h2>Study &amp; <em>credentials.</em></h2></div>
     <div class="creds">
-      <span></span>
+      <div class="cred speaking reveal">
+        <span class="org">World Flourishing Organization</span>
+        <h3>Flourishing Futures LIVE · Panellist</h3>
+        <p>20 Nov 2026 · WLAB, Quarry Bay · with Caroline Langston, Success CL</p>
+        <p class="speaking-body">I joined Caroline Langston from Success CL on a Gen Z panel about AI at work. The line I kept coming back to: use AI to clear admin, keep practising the skills you still need in person, and spend the freed time on public speaking.</p>
+        <div class="speaking-photos">
+          <img src="wfo-speaking-web.jpg" alt="Kun Lap Ming speaking at WFO Flourishing Futures LIVE in Quarry Bay">
+          <img src="wfo-group-web.jpg" alt="Group photo with Caroline Langston and guests after the WFO panel">
+        </div>
+        <a class="speaking-link" href="https://www.linkedin.com/company/world-flourishing-organization/" target="_blank" rel="noopener">World Flourishing Organization on LinkedIn ↗</a>
+      </div>
       <div class="cred reveal"><span class="org">HKUST</span><h3>BBA in Economics</h3><p>The Hong Kong University of Science and Technology</p></div>
       <div class="cred reveal d1"><span class="org">Anthropic</span><h3>AI Fluency: Framework &amp; Foundations</h3><p>Sep 2026</p></div>
       <div class="cred reveal d2"><span class="org">Google</span><h3>Introduction to Generative AI</h3><p>Sep 2026</p></div>
